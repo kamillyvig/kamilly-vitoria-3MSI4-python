@@ -12,6 +12,10 @@ n1, num1, n2, num2, n3, num3 = CadastroCandidato() #Retira da função
 while num1==num2 and num1==num3:
     print("Candidatos iguais, digite novamente!!!")
     CadastroCandidato()
+while num1==num2
+while num1==num2 or num1==num3 or num2==num3:
+    print("Candidatos iguais, digite novamente!!!")
+    CadastroCandidato()
 print("Sucesso!!! Candidatos Cadastrados e nenhum numero repetido!")
 print("-----Iniciando a Votação ----")
 quantidadeVotos = int(input("Digite quantas pessoas irão votar:  "))
